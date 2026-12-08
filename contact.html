@@ -1,0 +1,195 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+    <title>CitiGym</title>
+
+    <link rel="stylesheet" href="contact.css">
+    <link rel="icon" href="images/favicon_logo.png" type="image/x-icon">
+
+</head>
+
+<body>
+
+    <nav>
+        <ul class="navbar">
+
+            <li class="logo-section">
+                <img src="images/main_logo.png" alt="Citi Gym Logo">
+                <a href="index.html"> CitiGym </a>
+            </li>
+
+            <li><a href="aboutus.html">About Us</a></li>
+            <li><a href="activities.html">Activities</a></li>
+
+            <li class="dropdown">
+                <a href="training.html">Training</a>
+                <ul class="dropdown-menu">
+                    <li>
+                        <a href="personaltrainers.html"> Personal Trainers </a>
+                    </li>
+                </ul>
+            </li>
+
+            <li><a href="news.html">News</a></li>
+            <li><a class="active" href="contact.html">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <section class="contact-top">
+
+            <div class="contact-form-section">
+
+                <form id="contactForm">
+
+                    <label for="fname">First Name</label>
+                    <input type="text" id="fname" name="firstname" placeholder="Your name.." required>
+
+                    <label for="lname">Last Name</label>
+                    <input type="text" id="lname" name="lastname" placeholder="Your last name.." required>
+
+                    <label for="contact">Contact Method</label>
+                    <input type="text" id="contact" name="contact" placeholder="Your phone number or email.." required>
+
+                    <label for="subject">Subject</label>
+                    <textarea id="subject" name="subject" placeholder="Write something.." style="height:200px" required></textarea>
+
+                    <input type="submit" value="Submit">
+
+                </form>
+
+            </div>
+
+            <div class="contact-prompt">
+
+                <h2>Question about classes, a personal trainer or anything else?</h2>
+
+                <div class="contact-arrow">
+                    <p> Use contact form</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="contact-middle">
+
+            <div class="offers-reminder">
+                <h2>Dont forget to ask about our special offers!</h2>
+            </div>
+
+            <div class="telephone-section">
+                <h2>Prefer to speak to us?</h2>
+                <p>Call our friendly team:</p>
+                <p>07111222333</p>
+            </div>
+
+        </section>
+
+        <section class="contact-bottom">
+
+            <div class="offers-table" id="availableOffers">
+
+                <h2>Popular Offers</h2>
+
+                <table>
+
+                    <!-- Table headings -->
+                    <tr>
+                        <th>Offer</th>
+                        <th>Price</th>
+                        <th>Valid For</th>
+                        <th>Eligibility</th>
+                    </tr>
+
+                    <!-- Offer 1 -->
+                    <tr>
+                        <td>Student Membership</td>
+                        <td>£25</td>
+                        <td>One month</td>
+                        <td>Those with valid student ID</td>
+                    </tr>
+
+                    <!-- Offer 2 -->
+                    <tr>
+                        <td>New Member Offer</td>
+                        <td>£50</td>
+                        <td>Three months</td>
+                        <td>New CitiGym members</td>
+                    </tr>
+
+                    <!-- Offer 3 -->
+                    <tr>
+                        <td>Personal Training Package</td>
+                        <td>£50</td>
+                        <td>Three sessions</td>
+                        <td>All members</td>
+                    </tr>
+
+                    <!-- Offer 4 -->
+                    <tr>
+                        <td>Refer a Friend</td>
+                        <td>£10 discount</td>
+                        <td>Next payment</td>
+                        <td>Existing members</td>
+                    </tr>
+
+                </table>
+
+                <p>Click <a href="news.html" class="news-link">here</a> to view more!</p>
+            </div>
+
+            <div class="map-section">
+                <h2>Or want to speak in person?</h2>
+                <p>Pop in below:</p>
+
+                <iframe class="map"
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d43684.58907626606!2d-6.347659136838613!3d54.8697707544633!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x48603410cd42e129%3A0xd10181120eb86c9c!2sBallymena!5e0!3m2!1sen!2suk!4v1795724499872!5m2!1sen!2suk" width="400" height="450" style="border:0;
+    " allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+
+        </section>
+
+
+    </main>
+
+    <script>const contactForm = document.getElementById("contactForm");
+
+    contactForm.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        alert(
+            "Your message has been sent. A member of our team will be with you as soon as possible."
+        );
+
+        contactForm.reset();
+    });</script>
+
+
+    <footer>
+        <div class="footer-left">
+            <ul>
+                <li><a href="lol">Facebook <img src="images/facebook.png" alt="Facebook" class="social-icon"> </a></li>
+                <li><a href="lol">Instagram <img src="images/instagram.png" alt="Instagram logo" class="social-icon"> </a></li>
+                <li><a href="lol">Twitter <img src="images/twitter.png" alt="Twitter logo" class="social-icon"> </a></li>
+            </ul>
+        </div>
+
+        <div class="footer-right">
+            <ul>
+                <li> 📞 Telephone: 07111222333</li>
+                <li> 🌍 123 Ballymena Way</li>
+                <li> <a href="contact.html">🧾 Contact Us</a></li>
+            </ul>
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

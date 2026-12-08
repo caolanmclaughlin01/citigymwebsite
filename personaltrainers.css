@@ -1,0 +1,246 @@
+﻿
+.navbar {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: #333;
+    display: flex;
+    align-items: center;
+    font-size: x-large;
+}
+
+.logo-section {
+    display: flex;
+    align-items: center;
+    margin-right: auto;
+    color: white;
+    padding: 0 16px;
+}
+
+    .logo-section img {
+        width: 40px;
+        height: 40px;
+        margin-right: 10px;
+    }
+
+.navbar li a {
+    display: block;
+    color: white;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+    .navbar li a:hover {
+        background-color: #111;
+    }
+
+    .navbar li a.active {
+        background-color: hotpink;
+        color: white;
+    }
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #333;
+    min-width: 100px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    /*to get slide effect*/
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease-in-out;
+}
+
+.dropdown:hover .dropdown-menu {
+    max-height: 100px;
+}
+
+.dropdown-menu li a {
+    display: block;
+    padding: 12px 16px;
+    color: white;
+    text-decoration: none;
+}
+
+.dropdown-menu li a:hover {
+    background-color: #111;
+}
+
+body {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url("images/background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+main h1 {
+    color: white;
+    text-align: center;
+    font-size: 65px;
+}
+
+.personaltrainer-search {
+    width: 80%;
+    margin: 15px auto;
+    text-align: center;
+}
+
+.personaltrainer-search label {
+    display: block;
+    color: white;
+    font-size: 32px;
+    text-decoration: underline;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.personaltrainer-search input {
+    width: 70%;
+    max-width: 600px;
+    padding: 15px 20px;
+    border: 3px solid deeppink;
+    border-radius: 25px;
+    font-size: 25px;
+    outline: none;
+}
+
+.personaltrainer-search input:focus {
+    border-color: hotpink;
+    box-shadow: 0 0 20px hotpink;
+}
+
+.personaltrainers-container {
+    width: 80%;
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+.personaltrainer-card {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    background-color: hotpink;
+    color: white;
+    border: 2px solid white;
+    border-radius: 15px;
+    padding: 25px;
+    margin: 30px auto;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+/* Card effect when the mouse is over it */
+.personaltrainer-card:hover {
+    background-color: deeppink;
+    transform: scale(1.02);
+}
+
+.personaltrainer-card img {
+    width: 220px;
+    height: 250px;
+    object-fit: cover;
+    border: 2px solid white;
+    border-radius: 10px;
+    }
+
+.personaltrainer-information {
+/*    fills gap between image and text */
+    flex: 1;
+    text-align: center;
+}
+
+.personaltrainer-information h2 {
+    color: white;
+    font-size: 32px;
+    text-align: center;
+    text-decoration: underline;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.personaltrainer-information p {
+    font-size: 20px;
+    line-height: 1.5;
+    margin: 10px 0;
+}
+
+/* Contact button inside each trainer card */
+.contact-trainer {
+    display: inline-block;
+    background-color: white;
+    color: deeppink;
+    padding: 12px 25px;
+    margin-top: 10px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    transition: background-color 0.4s ease, transform 0.4s ease;
+}
+
+.contact-trainer:hover {
+    background-color: darkred;
+    color: white;
+    transform: scale(1.00);
+}
+
+#noResults {
+    display: none;
+    width: 70%;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #333;
+    color: white;
+    border: 2px solid hotpink;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 24px;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    margin-top: 50px;
+    padding: 20px;
+    font-size: large;
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-left ul,
+.footer-right ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.footer-left li,
+.footer-right li {
+    padding: 5px 0;
+}
+
+.footer-left a,
+.footer-right a {
+    color: white;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.social-icon {
+    width: 20px;
+    height: 20px;
+}
+
+.footer-left a:hover,
+.footer-right a:hover {
+    background-color: #111;
+}

@@ -1,0 +1,755 @@
+﻿<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>CitiGym</title>
+
+    <link rel="stylesheet" href="newspage.css">
+
+    <link rel="icon"
+          href="images/favicon_logo.png"
+          type="image/x-icon">
+
+</head>
+
+<body>
+
+    <!-- =========================
+         NAVIGATION BAR
+         ========================= -->
+
+    <nav>
+
+        <ul class="navbar">
+
+            <li class="logo-section">
+
+                <img src="images/main_logo.png"
+                     alt="CitiGym logo">
+
+                <a href="index.html">CitiGym</a>
+
+            </li>
+
+            <li>
+                <a href="aboutus.html">About Us</a>
+            </li>
+
+            <li>
+                <a href="activities.html">Activities</a>
+            </li>
+
+            <li class="dropdown">
+
+                <a href="training.html">Training</a>
+
+                <ul class="dropdown-menu">
+
+                    <li>
+                        <a href="personaltrainers.html">
+                            Personal Trainers
+                        </a>
+                    </li>
+
+                </ul>
+
+            </li>
+
+            <li>
+                <a class="active" href="news.html">News</a>
+            </li>
+
+            <li>
+                <a href="contact.html">Contact Us</a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+
+    <main>
+
+        <!-- =========================
+             TOP SECTION: OFFERS
+             ========================= -->
+
+        <section class="news-top">
+
+            <div class="special-offers">
+
+                <h1>Special Offers!</h1>
+
+                <img src="images/redarrow.png"
+                     alt="Arrow pointing towards the special offers">
+
+            </div>
+
+
+            <div class="offers-table" id="availableOffers">
+
+                <table>
+
+                    <!-- Table headings -->
+                    <tr>
+                        <th>Offer</th>
+                        <th>Price</th>
+                        <th>Valid For</th>
+                        <th>Eligibility</th>
+                    </tr>
+
+                    <!-- Offer 1 -->
+                    <tr>
+                        <td>Student Membership</td>
+                        <td>£25</td>
+                        <td>One month</td>
+                        <td>Those with a valid student ID</td>
+                    </tr>
+
+                    <!-- Offer 2 -->
+                    <tr>
+                        <td>New Member Offer</td>
+                        <td>£50</td>
+                        <td>Three months</td>
+                        <td>New CitiGym members</td>
+                    </tr>
+
+                    <!-- Offer 3 -->
+                    <tr>
+                        <td>Personal Training Package</td>
+                        <td>£50</td>
+                        <td>Three sessions</td>
+                        <td>All members</td>
+                    </tr>
+
+                    <!-- Offer 4 -->
+                    <tr>
+                        <td>Refer a Friend</td>
+                        <td>£10 discount</td>
+                        <td>Next payment</td>
+                        <td>Existing members</td>
+                    </tr>
+
+                    <!-- Offer 5 -->
+                    <tr>
+                        <td>Bundle of 15 PT Sessions</td>
+                        <td>£150</td>
+                        <td>Two weeks</td>
+                        <td>All members</td>
+                    </tr>
+
+                    <!-- Offer 6 -->
+                    <tr>
+                        <td>Seven-Day Trial</td>
+                        <td>Free</td>
+                        <td>Seven days</td>
+                        <td>New members</td>
+                    </tr>
+
+                    <!-- Offer 7 -->
+                    <tr>
+                        <td>Couples Discount</td>
+                        <td>£10 off joint membership</td>
+                        <td>Three months</td>
+                        <td>Couples joining together</td>
+                    </tr>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             MIDDLE SECTION
+             ========================= -->
+
+        <section class="news-middle">
+
+            <!-- Left side: filterable updates -->
+            <div class="updates-section">
+
+                <h2>Upcoming Events and Updates</h2>
+
+                <!-- Filter buttons -->
+                <div class="update-filters">
+
+                    <button type="button"
+                            onclick="filterUpdates('all')">
+                        All
+                    </button>
+
+                    <button type="button"
+                            onclick="filterUpdates('class')">
+                        Classes
+                    </button>
+
+                    <button type="button"
+                            onclick="filterUpdates('event')">
+                        Events
+                    </button>
+
+                    <button type="button"
+                            onclick="filterUpdates('notice')">
+                        Notices
+                    </button>
+
+                </div>
+
+
+                <!-- Update cards -->
+                <div class="updates-list">
+
+                    <!-- Class update -->
+                    <article class="update-card class">
+
+                        <p class="update-category">Class</p>
+
+                        <h3>Christmas Spin Class</h3>
+
+                        <p>
+                            <strong>Date:</strong>
+                            15 December
+                        </p>
+
+                        <p>
+                            <strong>Time:</strong>
+                            6:00pm
+                        </p>
+
+                        <p>
+                            A festive group cycling session for all
+                            fitness levels.
+                        </p>
+
+                    </article>
+
+
+                    <!-- Event update -->
+                    <article class="update-card event">
+
+                        <p class="update-category">Event</p>
+
+                        <h3>CitiGym Fitness Challenge</h3>
+
+                        <p>
+                            <strong>Date:</strong>
+                            20 December
+                        </p>
+
+                        <p>
+                            Take part in a selection of strength and
+                            cardio challenges.
+                        </p>
+
+                    </article>
+
+
+                    <!-- Notice update -->
+                    <article class="update-card notice">
+
+                        <p class="update-category">Notice</p>
+
+                        <h3>Temporary Cleaning Closure</h3>
+
+                        <p>
+                            The gym will close early while deep cleaning
+                            takes place.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+
+            <!-- Right side: member-story slideshow -->
+            <div class="stories-section">
+
+                <h2>Member Stories</h2>
+
+                <div class="member-slideshow">
+
+                    <!-- Story 1 -->
+                    <article class="member-story">
+
+                        <img src="images/jojo.jpg"
+                             alt="Member powerlifting success story">
+
+                        <h3>Jojo's Powerlifting Achievement</h3>
+
+                        <p>
+                            Jojo achieved first place in a powerlifting
+                            competition after following guidance from
+                            our PT, Caolán.
+                        </p>
+
+                    </article>
+
+
+                    <!-- Story 2 -->
+                    <article class="member-story">
+
+                        <img src="images/member_jane.jpg"
+                             alt="Member marathon success story">
+
+                        <h3>Jane's Marathon Achievement</h3>
+
+                        <p>
+                            Jane completed her first marathon after
+                            attending regular endurance sessions.
+                        </p>
+
+                    </article>
+
+
+                    <!-- Story 3 -->
+                    <article class="member-story">
+
+                        <img src="images/member_lucy.jpg"
+                             alt="Member fitness success story">
+
+                        <h3>Lucy's Fitness Success</h3>
+
+                        <p>
+                            Lucy has made excellent progress over the
+                            past two months through regular attendance
+                            at our gym.
+                        </p>
+
+                    </article>
+
+                </div>
+
+
+                <!-- Slideshow controls -->
+                <div class="slideshow-controls">
+
+                    <button type="button"
+                            onclick="changeStory(-1)">
+                        Previous
+                    </button>
+
+                    <span id="storyPosition">
+                        1 of 3
+                    </span>
+
+                    <button type="button"
+                            onclick="changeStory(1)">
+                        Next
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             BOTTOM SECTION
+             ========================= -->
+
+        <section class="news-bottom">
+
+            <!-- Left panel: voting box -->
+            <div class="voting-section">
+
+                <h2>Cast Your Vote!</h2>
+
+                <p>What should be CitiGym's next class?</p>
+
+                <form id="votingForm">
+
+                    <label class="vote-option">
+                        <input type="radio"
+                               name="classVote"
+                               value="Dance"
+                               required>
+                        Dance
+                    </label>
+
+                    <label class="vote-option">
+                        <input type="radio"
+                               name="classVote"
+                               value="MMA">
+                        MMA
+                    </label>
+
+                    <label class="vote-option">
+                        <input type="radio"
+                               name="classVote"
+                               value="Outdoor Bootcamp">
+                        Outdoor Bootcamp
+                    </label>
+
+                    <label class="vote-option">
+                        <input type="radio"
+                               name="classVote"
+                               value="Kickboxing">
+                        Kickboxing
+                    </label>
+
+                    <button type="submit" class="vote-button">
+                        Submit Vote
+                    </button>
+
+                </form>
+
+                <p id="voteMessage"></p>
+
+            </div>
+
+
+            <!-- Centre panel: community image -->
+            <div class="news-image-section">
+
+                <h2>Join Our Community!</h2>
+
+                <img src="images/community_photo.png"
+                     alt="CitiGym community group">
+
+                <p>This could be you and your new crew!</p>
+
+            </div>
+
+
+            <!-- Right panel: countdown -->
+            <div class="countdown-section">
+
+                <h2>CitiGym Annual Party</h2>
+
+                <p class="countdown-introduction">
+                    Get ready to party:
+                </p>
+
+                <div class="countdown-timer">
+
+                    <div class="countdown-unit">
+                        <span id="days">0</span>
+                        <p>Days</p>
+                    </div>
+
+                    <div class="countdown-unit">
+                        <span id="hours">0</span>
+                        <p>Hours</p>
+                    </div>
+
+                    <div class="countdown-unit">
+                        <span id="minutes">0</span>
+                        <p>Minutes</p>
+                    </div>
+
+                    <div class="countdown-unit">
+                        <span id="seconds">0</span>
+                        <p>Seconds</p>
+                    </div>
+
+                </div>
+
+                <p id="countdownMessage">
+                    Join us on 15 January at 6:30pm!
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         FOOTER
+         ========================= -->
+
+    <footer>
+
+        <div class="footer-left">
+
+            <ul>
+
+                <li>
+
+                    <a href="#">
+
+                        Facebook
+
+                        <img src="images/facebook.png"
+                             alt="Facebook logo"
+                             class="social-icon">
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="#">
+
+                        Instagram
+
+                        <img src="images/instagram.png"
+                             alt="Instagram logo"
+                             class="social-icon">
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="#">
+
+                        Twitter
+
+                        <img src="images/twitter.png"
+                             alt="Twitter logo"
+                             class="social-icon">
+
+                    </a>
+
+                </li>
+
+            </ul>
+
+        </div>
+
+
+        <div class="footer-right">
+
+            <ul>
+
+                <li>📞 Telephone: 07111 222333</li>
+
+                <li>🌍 123 Ballymena Way</li>
+
+                <li>
+
+                    <a href="contact.html">
+                        🧾 Contact Us
+                    </a>
+
+                </li>
+
+            </ul>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =========================
+         JAVASCRIPT
+         ========================= -->
+
+    <script>
+
+        /* EVENTS AND UPDATES FILTER */
+
+        function filterUpdates(category) {
+
+            const updateCards =
+                document.getElementsByClassName("update-card");
+
+            for (let i = 0; i < updateCards.length; i++) {
+
+                if (category === "all") {
+
+                    updateCards[i].style.display = "block";
+
+                } else if (
+                    updateCards[i].classList.contains(category)
+                ) {
+
+                    updateCards[i].style.display = "block";
+
+                } else {
+
+                    updateCards[i].style.display = "none";
+
+                }
+
+            }
+
+        }
+
+
+        /* MEMBER-STORY SLIDESHOW */
+
+        let currentStory = 0;
+
+
+        function showStory() {
+
+            const stories =
+                document.getElementsByClassName("member-story");
+
+            /* Hide every story */
+            for (let i = 0; i < stories.length; i++) {
+
+                stories[i].style.display = "none";
+
+            }
+
+            /* Show the selected story */
+            stories[currentStory].style.display = "block";
+
+
+            /* Update the story position */
+            const storyPosition =
+                document.getElementById("storyPosition");
+
+            storyPosition.textContent =
+                (currentStory + 1) + " of " + stories.length;
+
+        }
+
+
+        function changeStory(direction) {
+
+            const stories =
+                document.getElementsByClassName("member-story");
+
+            currentStory = currentStory + direction;
+
+
+            /* Return to the first story after the final story */
+            if (currentStory >= stories.length) {
+
+                currentStory = 0;
+
+            }
+
+
+            /* Move to the final story before the first story */
+            if (currentStory < 0) {
+
+                currentStory = stories.length - 1;
+
+            }
+
+
+            showStory();
+
+        }
+
+
+        /* Display the first story when the page loads */
+        showStory();
+
+
+        /* VOTING SYSTEM */
+
+        const votingForm =
+            document.getElementById("votingForm");
+
+        const voteMessage =
+            document.getElementById("voteMessage");
+
+
+        votingForm.addEventListener("submit", function (event) {
+
+            /* Stop the form refreshing the page */
+            event.preventDefault();
+
+
+            /* Find the selected radio button */
+            const selectedVote =
+                document.querySelector(
+                    'input[name="classVote"]:checked'
+                );
+
+
+            /* Display the confirmation message */
+            voteMessage.textContent =
+                "Thank you for voting for " +
+                selectedVote.value +
+                "!";
+
+
+            /* Clear the selected radio button */
+            votingForm.reset();
+
+        });
+
+        /* COUNTDOWN TIMER */
+
+        const eventDate =
+            new Date("2027-01-15T18:30:00").getTime();
+
+
+        function updateCountdown() {
+
+            const currentTime =
+                new Date().getTime();
+
+            const remainingTime =
+                eventDate - currentTime;
+
+
+            if (remainingTime <= 0) {
+
+                document.getElementById("days").textContent = "0";
+                document.getElementById("hours").textContent = "0";
+                document.getElementById("minutes").textContent = "0";
+                document.getElementById("seconds").textContent = "0";
+
+                document.getElementById("countdownMessage").textContent =
+                    "The Annual Party has started!";
+
+                clearInterval(countdownInterval);
+
+                return;
+            }
+
+
+            const days =
+                Math.floor(
+                    remainingTime / (1000 * 60 * 60 * 24)
+                );
+
+            const hours =
+                Math.floor(
+                    (remainingTime % (1000 * 60 * 60 * 24)) /
+                    (1000 * 60 * 60)
+                );
+
+            const minutes =
+                Math.floor(
+                    (remainingTime % (1000 * 60 * 60)) /
+                    (1000 * 60)
+                );
+
+            const seconds =
+                Math.floor(
+                    (remainingTime % (1000 * 60)) /
+                    1000
+                );
+
+
+            document.getElementById("days").textContent = days;
+            document.getElementById("hours").textContent = hours;
+            document.getElementById("minutes").textContent = minutes;
+            document.getElementById("seconds").textContent = seconds;
+        }
+
+
+        const countdownInterval =
+            setInterval(updateCountdown, 1000);
+
+        updateCountdown();
+
+    </script>
+
+</body>
+
+</html>

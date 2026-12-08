@@ -1,0 +1,312 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+    <title>CitiGym</title>
+
+    <link rel="stylesheet" href="personaltrainers.css">
+    <link rel="icon" href="images/favicon_logo.png" type="image/x-icon">
+
+</head>
+
+<body>
+
+    <nav>
+        <ul class="navbar">
+
+            <li class="logo-section">
+                <img src="images/main_logo.png" alt="Citi Gym Logo">
+                <a href="index.html"> CitiGym </a>
+            </li>
+
+            <li><a href="aboutus.html">About Us</a></li>
+            <li><a href="activities.html">Activities</a></li>
+
+            <li class="dropdown">
+
+                <a class="active" href="training.html">Training</a>
+
+                <ul class="dropdown-menu">
+                    <li>
+                        <a href="personaltrainers.html">Personal Trainers</a>
+                    </li>
+                </ul>
+
+            </li>
+
+            <li><a href="news.html">News</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h1>Meet the crew!</h1>
+
+        <div class="personaltrainer-search">
+            <label for="personaltrainerSearch">Search keyword for the perfect PT match!:</label>
+
+            <input type="text"
+                   id="personaltrainerSearch"
+                   placeholder="Enter name, specialty or skill..."
+                   oninput="searchTrainers()">
+        </div>
+
+        <div class="personaltrainers-container">
+            <div class="personaltrainer-card"
+                 data-keywords="caolan mclaughlin strength weight loss beginner nutrition bodybuilding gain muscle">
+
+                <img src="images/trainer_caolan.jpg" alt="Personal trainer Caolán McLaughlin">
+
+                <div class="personaltrainer-information">
+
+                    <h2>Caolán McLaughlin</h2>
+
+                    <p>
+                        <strong>Specialties:</strong>
+                        Strength training , bodybuilding, weight loss and beginner fitness
+                    </p>
+
+                    <p>
+                        <strong>Available:</strong>
+                        Monday, Wednesday and Friday
+                    </p>
+
+                    <a href="contact.html" class="contact-trainer">
+                        Contact Caolán
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="personaltrainer-card"
+                 data-keywords="megan elliot cardio marathon endurance weight loss nutrition gymnastics">
+
+                <img src="images/trainer_megan.png" alt="Personal trainer Megan Elliot">
+
+                <div class="personaltrainer-information">
+
+                    <h2>Megan Elliot</h2>
+
+                    <p>
+                        <strong>Specialties:</strong>
+                        Cardio, endurance, crossfit, weight loss, nutrition for all levels
+                    </p>
+
+                    <p>
+                        <strong>Available:</strong>
+                        Monday-Friday
+                    </p>
+
+                    <a href="contact.html" class="contact-trainer">
+                        Contact Megan
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="personaltrainer-card"
+                 data-keywords="david hughes powerlifting strength advanced muscle strong strength">
+
+                <img src="images/trainer_david.png" alt="Personal trainer David Hughes">
+
+                <div class="personaltrainer-information">
+
+                    <h2>David Hughes</h2>
+
+                    <p>
+                        <strong>Specialties:</strong>
+                        Powerlifting, strength, muscle gain for advanced levels
+                    </p>
+
+                    <p>
+                        <strong>Available:</strong>
+                        Tuesday, Wednesday, Friday and Saturday
+                    </p>
+
+                    <a href="contact.html" class="contact-trainer">
+                        Contact David
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="personaltrainer-card"
+                 data-keywords="lucy conlon crossfit beginner glute building women nutrition">
+
+                <img src="images/trainer_lucy.png" alt="Personal trainer David Hughes">
+
+                <div class="personaltrainer-information">
+
+                    <h2>Lucy Conlon</h2>
+
+                    <p>
+                        <strong>Specialties:</strong>
+                        Expert in women exercise and nutrition.
+                    </p>
+
+                    <p>
+                        <strong>Available:</strong>
+                        Monday-Sunday
+                    </p>
+
+                    <a href="contact.html" class="contact-trainer">
+                        Contact Lucy
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="personaltrainer-card"
+                 data-keywords="kate jackson beginner all ages newbie young old">
+
+                <img src="images/trainer_kate.png" alt="Personal trainer kate jackson">
+
+                <div class="personaltrainer-information">
+
+                    <h2>Kate Jackson</h2>
+
+                    <p>
+                        <strong>Specialties:</strong>
+                        Perfect for those new to the gym. All ages and levels welcomed
+                    </p>
+
+                    <p>
+                        <strong>Available:</strong>
+                        Monday-Saturday
+                    </p>
+
+                    <a href="contact.html" class="contact-trainer">
+                        Contact Kate
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="personaltrainer-card"
+                 data-keywords="ciaran morrow intermediate powerlifting bodybuilding hydrox fat loss muscle gain">
+
+                <img src="images/trainer_ciaran.png" alt="Personal trainer Ciaran Morrow">
+
+                <div class="personaltrainer-information">
+
+                    <h2>Ciaran Morrow</h2>
+
+                    <p>
+                        <strong>Specialties:</strong>
+                        Powerlifting, bodybuilding, strength, fat loss and hydrox
+                    </p>
+
+                    <p>
+                        <strong>Available:</strong>
+                        Wednesday-Sunday
+                    </p>
+
+                    <a href="contact.html" class="contact-trainer">
+                        Contact Ciaran
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- No-results message -->
+        <p id="noResults">
+            Sorry, no personal trainers match your search.
+        </p>
+
+    </main>
+
+
+    <footer>
+        <div class="footer-left">
+            <ul>
+                <li><a href="lol">Facebook <img src="images/facebook.png" alt="Facebook" class="social-icon"> </a></li>
+                <li><a href="lol">Instagram <img src="images/instagram.png" alt="Instagram logo" class="social-icon"> </a></li>
+                <li><a href="lol">Twitter <img src="images/twitter.png" alt="Twitter logo" class="social-icon"> </a></li>
+            </ul>
+        </div>
+
+        <div class="footer-right">
+            <ul>
+                <li> 📞 Telephone: 07111222333</li>
+                <li> 🌍 123 Ballymena Way</li>
+                <li> <a href="contact.html">🧾 Contact Us</a></li>
+            </ul>
+        </div>
+
+    </footer>
+
+    <script>
+        function searchTrainers() {
+
+            // Find the search input
+            const searchInput =
+                document.getElementById("personaltrainerSearch");
+
+            // Get what the user typed
+            const searchTerm =
+                searchInput.value.toLowerCase().trim();
+
+            // Find all personal trainer cards
+            const trainerCards =
+                document.getElementsByClassName("personaltrainer-card");
+
+            // Begin with zero matches
+            let matches = 0;
+
+            // Check every personal trainer card
+            for (let i = 0; i < trainerCards.length; i++) {
+
+                // Read the visible text inside the card
+                const trainerText =
+                    trainerCards[i].textContent.toLowerCase();
+
+                // Read the card's hidden keywords
+                const trainerKeywords =
+                    trainerCards[i].getAttribute("data-keywords").toLowerCase();
+
+                // Combine the visible text and hidden keywords
+                const searchableInformation =
+                    trainerText + " " + trainerKeywords;
+
+                // Check whether the information includes the search term
+                if (searchableInformation.includes(searchTerm)) {
+
+                    // Display matching trainer
+                    trainerCards[i].style.display = "flex";
+                    matches++;
+
+                } else {
+
+                    // Hide non-matching trainer
+                    trainerCards[i].style.display = "none";
+
+                }
+            }
+
+            // Find the no-results message
+            const noResultsMessage =
+                document.getElementById("noResults");
+
+            // Show the message if no trainers matched
+            if (matches === 0) {
+                noResultsMessage.style.display = "block";
+            } else {
+                noResultsMessage.style.display = "none";
+            }
+        }
+    </script>
+
+</body>
+
+</html>

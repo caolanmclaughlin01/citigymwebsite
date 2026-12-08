@@ -1,0 +1,263 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+    <title>CitiGym</title>
+    <link rel="stylesheet" href="activitiespage.css">
+    <link rel="icon" href="images/favicon_logo.png" type="image/x-icon">
+
+
+</head>
+
+<body>
+
+    <nav>
+        <ul class="navbar">
+
+            <li class="logo-section">
+                <img src="images/main_logo.png" alt="Citi Gym Logo">
+                <a href="index.html"> CitiGym </a>
+            </li>
+
+            <li><a href="aboutus.html">About Us</a></li>
+            <li><a class="active" href="activities.html">Activities</a></li>
+
+            <li class="dropdown">
+                <a href="training.html">Training</a>
+                <ul class="dropdown-menu">
+                    <li>
+                        <a href="personaltrainers.html"> Personal Trainers </a>
+                    </li>
+                </ul>
+            </li>
+
+            <li><a href="news.html">News</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <h1>See our Upcoming Activities & Classes!</h1>
+
+        <div class="filter-buttons">
+
+            <p class="filter-label">Pick your choice:</p>
+
+            <button onclick="filterClasses('all')">All</button>
+            <button onclick="filterClasses('cardio')">Cardio</button>
+            <button onclick="filterClasses('strength')">Strength</button>
+            <button onclick="filterClasses('flexibility')">Flexibility</button>
+            <button onclick="filterClasses('beginner')">Beginner</button>
+            <button onclick="filterClasses('intermediate')">Intermediate</button>
+            <button onclick="filterClasses('advanced')">Advanced</button>
+
+        </div>
+
+
+        <div class="class-card flexibility beginner">
+            <h3>Yoga</h3>
+
+            <p><strong>Type:</strong> Flexibility</p>
+            <p><strong>Difficulty:</strong> Beginner</p>
+            <p><strong>Duration:</strong> 45 Minutes</p>
+            <p><strong>Schedule:</strong> Monday, 9:15am</p>
+            <p><strong>Price:</strong> £25</p>
+        </div>
+
+
+        <div class="class-card cardio beginner">
+            <h3>Spin Class</h3>
+
+            <p><strong>Type:</strong> Cardio</p>
+            <p><strong>Difficulty:</strong> Beginner</p>
+            <p><strong>Duration:</strong> 45 Minutes</p>
+            <p><strong>Schedule:</strong> Monday, 6:00pm</p>
+            <p><strong>Price:</strong> £15</p>
+        </div>
+
+        <div class="class-card strength intermediate">
+            <h3>Intro To Bodybuilding</h3>
+
+            <p><strong>Type:</strong> Strength</p>
+            <p><strong>Difficulty:</strong> Intermediate</p>
+            <p><strong>Duration:</strong> 1 hour 15 Minutes </p>
+            <p><strong>Schedule:</strong> Monday, 6:00pm</p>
+            <p><strong>Price:</strong> £25</p>
+        </div>
+
+
+        <div class="class-card cardio advanced">
+            <h3>HIIT</h3>
+
+            <p><strong>Type:</strong> Cardio</p>
+            <p><strong>Difficulty:</strong> Advanced</p>
+            <p><strong>Duration:</strong> 30 Minutes</p>
+            <p><strong>Schedule:</strong> Tuesday, 10:00am</p>
+            <p><strong>Price:</strong> £20</p>
+        </div>
+
+
+        <div class="class-card strength advanced">
+            <h3>Box Fit</h3>
+
+            <p><strong>Type:</strong> Strength</p>
+            <p><strong>Difficulty:</strong> Advanced</p>
+            <p><strong>Duration:</strong> 60 Minutes</p>
+            <p><strong>Schedule:</strong> Tuesday, 7:00pm</p>
+            <p><strong>Price:</strong> £10</p>
+        </div>
+
+
+        <div class="class-card flexibility advanced">
+            <h3>Pilates</h3>
+
+            <p><strong>Type:</strong> Flexibility</p>
+            <p><strong>Difficulty:</strong> Advanced</p>
+            <p><strong>Duration:</strong> 60 Minutes</p>
+            <p><strong>Schedule:</strong> Wednesday, 11:00am</p>
+            <p><strong>Price:</strong> £15</p>
+        </div>
+
+        <div class="class-card cardio intermediate">
+            <h3>Cycle</h3>
+
+            <p><strong>Type:</strong> Cardio</p>
+            <p><strong>Difficulty:</strong> Intermediate</p>
+            <p><strong>Duration:</strong> 50 Minutes</p>
+            <p><strong>Schedule:</strong> Wednesday, 12:00pm</p>
+            <p><strong>Price:</strong> £20</p>
+        </div>
+
+        <div class="class-card strength intermediate">
+            <h3>Weightlifting</h3>
+
+            <p><strong>Type:</strong> Strength</p>
+            <p><strong>Difficulty:</strong> Intermediate</p>
+            <p><strong>Duration:</strong> 1 hour 15 Minutes </p>
+            <p><strong>Schedule:</strong> Wednesday, 6:00pm</p>
+            <p><strong>Price:</strong> £30</p>
+        </div>
+
+        <div class="class-card cardio beginner">
+            <h3>Cycle</h3>
+
+            <p><strong>Type:</strong> Cardio</p>
+            <p><strong>Difficulty:</strong> Beginner</p>
+            <p><strong>Duration:</strong> 30 Minutes</p>
+            <p><strong>Schedule:</strong> Thursday, 10:00am</p>
+            <p><strong>Price:</strong> £10</p>
+        </div>
+
+        <div class="class-card cardio beginner">
+            <h3>Yoga</h3>
+
+            <p><strong>Type:</strong> Cardio</p>
+            <p><strong>Difficulty:</strong> Beginner</p>
+            <p><strong>Duration:</strong> 30 Minutes</p>
+            <p><strong>Schedule:</strong> Thursday, 5:00pm</p>
+            <p><strong>Price:</strong> £25</p>
+        </div>
+
+
+        <div class="class-card cardio intermediate">
+            <h3>Boxing</h3>
+
+            <p><strong>Type:</strong> Cardio</p>
+            <p><strong>Difficulty:</strong> Intermediate</p>
+            <p><strong>Duration:</strong> 50 Minutes</p>
+            <p><strong>Schedule:</strong> Friday, 12:00pm</p>
+            <p><strong>Price:</strong> £10</p>
+        </div>
+
+        <div class="class-card cardio beginner">
+            <h3>Circuit Training</h3>
+
+            <p><strong>Type:</strong> Cardio </p>
+            <p><strong>Difficulty:</strong> Beginner</p>
+            <p><strong>Duration:</strong> 50 Minutes</p>
+            <p><strong>Schedule:</strong> Friday, 4:00pm</p>
+            <p><strong>Price:</strong> £20</p>
+        </div>
+
+        <div class="class-card strength advanced">
+            <h3>Powerlifting</h3>
+
+            <p><strong>Type:</strong> Strength</p>
+            <p><strong>Difficulty:</strong> Advanced</p>
+            <p><strong>Duration:</strong> 1 hour 30 Minutes </p>
+            <p><strong>Schedule:</strong> Friday, 6:00pm</p>
+            <p><strong>Price:</strong> £30</p>
+        </div>
+
+        <h4>
+            Interested?
+            <a href="contact.html"> Contact Us </a>
+            Now! <br />
+            Members get a discount!
+        </h4>
+
+        <div class="class-gallery">
+            <img src="images/activities_image1.jpg" alt="Gym Class" />
+            <img src="images/activities_image2.jpg" alt="Gym Class" />
+            <img src="images/activities_image3.jpg" alt="Gym Class" />
+        </div>
+
+    </main>
+
+
+    <footer>
+        <div class="footer-left">
+            <ul>
+                <li><a href="lol">Facebook <img src="images/facebook.png" alt="Facebook" class="social-icon"> </a></li>
+                <li><a href="lol">Instagram <img src="images/instagram.png" alt="Instagram logo" class="social-icon"> </a></li>
+                <li><a href="lol">Twitter <img src="images/twitter.png" alt="Twitter logo" class="social-icon"> </a></li>
+            </ul>
+        </div>
+
+        <div class="footer-right">
+            <ul>
+                <li> 📞 Telephone: 07111222333</li>
+                <li> 🌍 123 Ballymena Way</li>
+                <li> <a href="contact.html">🧾 Contact Us</a></li>
+            </ul>
+        </div>
+
+    </footer>
+
+    <script>
+
+        function filterClasses(category) {
+
+            let classes = document.getElementsByClassName("class-card");
+
+            for (let i = 0; i < classes.length; i++) {
+
+                if (category === "all") {
+
+                    classes[i].style.display = "block";
+
+                }
+
+                else if (classes[i].classList.contains(category)) {
+
+                    classes[i].style.display = "block";
+
+                }
+
+                else {
+
+                    classes[i].style.display = "none";
+
+                }
+            }
+        }
+
+    </script>
+
+</body>
+
+</html>
